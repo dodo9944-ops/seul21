@@ -4114,7 +4114,7 @@
     "post_fail_count": 0,
     "fail_reasons": [],
     "shortfall_reason": "목표 3건 중 3건 전부 부족(0건 게시). WebSearch로 확인된 후보는 전부 (1) 도시정비법 관련성이 낮거나 다른 법령(주택법) 사안이거나, (2) 보도 시점이 24~48시간 신선도 기준을 명백히 초과(2026년 7월~10월)하거나, (3) 머니투데이 정비사업 시리즈·서울시 고시 목록처럼 게시일자가 표시되지 않아 신선도를 확정할 수 없었음. WebFetch가 전 외부 뉴스 호스트에서 getaddrinfo ENOTFOUND로 차단되어(18일 연속) 1차 소스 원문으로 세부 사실·보도일자를 직접 확정하는 작업이 불가능했음. 추측 게시 금지 원칙(지시 3번) 및 품질 낮은·불확정 기사로 억지로 채우지 않는다는 원칙(지시 2번)에 따라 0건으로 정상 종료함. 3일 연속(2026-11-28~11-30) 0건 게시 — 세션 네트워크 허용 목록에 주요 뉴스 호스트(news.mtn.co.kr 등)와 cleanup.seoul.go.kr이 포함되지 않아 발생하는 구조적 제약으로 판단됨.",
-    "commit_sha": "PENDING",
+    "commit_sha": "52f979e03",
     "pushed_branch": "backup-bitseum-rebrand-20260824",
     "deploy_status": "해당 없음 — 게시 0건으로 배포 대상 변경사항 없음(로그 파일만 커밋). 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
     "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음, 본 작업에서 데이터 파일 변경 없음). 신규 게시 항목이 없어 downloads/*.html 생성, fileMap/newsFileMap 등록 작업 자체가 발생하지 않음. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음.",
