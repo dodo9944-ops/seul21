@@ -4180,5 +4180,33 @@
       "posted_announcement_ids": [],
       "note": "19일 연속(11/14~12/02) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 자동 실행(스케줄) 세션에는 승인자가 없어 update_environment 재요청은 시도하지 않음. 대장이 이 호스트와 주요 뉴스 호스트(news.mtn.co.kr, www.khan.co.kr 등)를 세션 네트워크 허용 목록에 등록해주면 해제 가능 — 5일 연속(2026-11-28~12-02) 뉴스·공고 게시 0건 지속 중."
     }
+  },
+  {
+    "run_at_kst": "2026-12-03 06:38",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch로 재개발·재건축·정비사업 관련 질의 4건 수행(최근 뉴스 전반, 모아타운·신속통합기획·조합설립인가, 도시정비법 개정·공사비·HUG·이주비, 시공사 선정 국토교통부 12월1~2일). 모두 2026년 7~11월 보도 또는 날짜 불명 자료만 확인되고 24~48시간 이내 신선 기사는 발견되지 않았음. WebFetch로 cleanup.seoul.go.kr, www.korea.kr 원문 확인 시도 — 둘 다 getaddrinfo ENOTFOUND(세션 네트워크 허용 목록 외부)로 즉시 차단. curl -sS -A Mozilla/5.0 로 cleanup.seoul.go.kr 접속 시도 — agent-proxy가 'CONNECT tunnel failed, response 403'으로 즉시 차단 확인(20일 연속, 2026-11-14~2026-12-03). news.mtn.co.kr/www.khan.co.kr/m.seoul.co.kr/www.hankyung.com/dealsite.co.kr 5개 호스트에 curl 직접 접속 시도 — 전부 동일하게 'CONNECT tunnel failed, response 403' 차단 확인. get_environment로 세션 네트워크 정책을 직접 조회해 근본 원인을 확정함: allowed_hosts가 빈 배열([])인 limited 정책으로, 패키지 매니저·MCP 서버 외 모든 외부 뉴스·정부 호스트가 구조적으로 차단되어 있음.",
+    "candidate_articles_reviewed": 4,
+    "candidates_excluded_as_duplicate_or_stale": [
+      "모아통합기획 후보지 공모 관련 서울시 자료 — 11월 2일 접수 시작 보도로 24~48시간 신선도 기준 명백히 초과하여 제외",
+      "미아2구역(강북구) 시공사 선정 입찰마감 11월26일 보도 — 신선도 기준 초과하여 제외",
+      "제20차 소규모주택정비 통합심의 소위원회(숭인동 모아타운 등) 심의 자료 — 연도 확인 불가·1차 소스(WebFetch) 접근 차단으로 사실관계 확정 불가하여 제외",
+      "도시정비법 공사비 검증·중앙도시분쟁조정위원회 관련 법안 — 국회 본회의 통과·공포·시행 여부가 검색 결과로 확정되지 않아 보수적으로 제외"
+    ],
+    "final_selected": [],
+    "post_success_count": 0,
+    "post_fail_count": 0,
+    "fail_reasons": [],
+    "shortfall_reason": "목표 3건 중 3건 전부 부족(0건 게시). WebSearch로 확인된 후보는 전부 보도 시점이 24~48시간 신선도 기준을 명백히 초과하거나(2026년 7~11월) 법안 시행 여부·심의 연도 등 사실관계가 불확정이었음. WebFetch·curl이 뉴스·정부 호스트 전부(cleanup.seoul.go.kr, www.korea.kr, news.mtn.co.kr, www.khan.co.kr, m.seoul.co.kr, www.hankyung.com, dealsite.co.kr)에서 차단되어 1차 소스 원문으로 보도일자·세부사실을 직접 확정하는 작업이 불가능했음. 추측 게시 금지 원칙(지시 3번) 및 품질 낮은·불확정 기사로 억지로 채우지 않는다는 원칙(지시 2번)에 따라 0건으로 정상 종료함. 6일 연속(2026-11-28~12-03) 뉴스 0건, 20일 연속(2026-11-14~12-03) 정비몽땅 공고 0건 게시 지속. 본 실행에서 get_environment로 세션 환경을 조회해 원인이 세션 네트워크 정책(allowed_hosts=[], limited)임을 확정하고, update_environment로 7개 호스트(cleanup.seoul.go.kr, www.korea.kr, news.mtn.co.kr, www.khan.co.kr, m.seoul.co.kr, www.hankyung.com, dealsite.co.kr) 허용 추가를 시도했으나 '자동 실행 세션에는 승인자가 없어 거부됨' 응답을 받음 — 대장이 직접 'Run now'로 본 작업을 실행하며 승인 요청에 응답하거나, 환경설정(Settings)에서 직접 호스트를 허용 목록에 추가해야만 해제 가능.",
+    "commit_sha": "PENDING",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 게시 0건으로 배포 대상 변경사항 없음(로그 파일만 커밋). 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음, 본 작업에서 데이터 파일 변경 없음). 신규 게시 항목이 없어 downloads/*.html 생성, fileMap/newsFileMap 등록 작업 자체가 발생하지 않음. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음.",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 agent-proxy가 'CONNECT tunnel failed, response 403'(no rule or network setting allows this host)로 즉시 차단 확인(20일 연속, 2026-11-14~2026-12-03). WebFetch로도 동일 URL 시도 시 getaddrinfo ENOTFOUND로 차단.",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "note": "20일 연속(11/14~12/03) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 자동 실행(스케줄) 세션에는 승인자가 없어 update_environment 호출은 시도했으나 승인자 부재로 거부됨(응답: 'nobody is present on this routine run'). 대장이 'Run now'로 직접 이 작업을 실행하며 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr 등 7개 호스트를 직접 등록해주면 해제 가능 — 6일 연속(11/28~12/03) 뉴스 게시 0건, 20일 연속 공고 게시 0건 지속 중."
+    }
   }
 ]
