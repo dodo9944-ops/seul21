@@ -4224,7 +4224,7 @@
     "post_fail_count": 0,
     "fail_reasons": [],
     "shortfall_reason": "목표 3건 중 3건 전부 부족(0건 게시). WebSearch로 확인된 후보는 전부 보도 시점이 24~48시간 신선도 기준을 명백히 초과하거나(2025년 12월~2026년 11월) 연도·사실관계가 불확정이었음. WebFetch·curl이 뉴스·정부 호스트(news.mtn.co.kr, cleanup.seoul.go.kr 등)에서 여전히 차단되어 1차 소스 원문으로 보도일자·세부사실을 직접 확정하는 작업이 불가능했음. 추측 게시 금지 원칙(지시 3번) 및 품질 낮은·불확정 기사로 억지로 채우지 않는다는 원칙(지시 2번)에 따라 0건으로 정상 종료함. 7일 연속(2026-11-28~12-04) 뉴스 0건, 21일 연속(2026-11-14~12-04) 정비몽땅 공고 0건 게시 지속. 본 실행에서 update_environment로 9개 호스트(cleanup.seoul.go.kr, www.korea.kr, news.mtn.co.kr, www.khan.co.kr, m.seoul.co.kr, www.hankyung.com, dealsite.co.kr, www.sedaily.com, economist.co.kr) 허용 추가를 재시도했으나 '자동 실행 세션에는 승인자가 없어 거부됨' 응답을 받음(전일과 동일) — 대장이 직접 'Run now'로 본 작업을 실행하며 승인 요청에 응답하거나, 환경설정(Settings)에서 직접 호스트를 허용 목록에 추가해야만 해제 가능. 반복 재시도는 더 이상 해결을 가져오지 않는 것으로 판단되어, 이 로그와 함께 대장에게 별도 알림(PushNotification)을 발송함.",
-    "commit_sha": "PENDING",
+    "commit_sha": "079c2dacb",
     "pushed_branch": "backup-bitseum-rebrand-20260824",
     "deploy_status": "해당 없음 — 게시 0건으로 배포 대상 변경사항 없음(로그 파일만 커밋). 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
     "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음, 본 작업에서 데이터 파일 변경 없음). 신규 게시 항목이 없어 downloads/*.html 생성, fileMap/newsFileMap 등록 작업 자체가 발생하지 않음. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음.",
