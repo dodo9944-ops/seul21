@@ -4252,7 +4252,7 @@
     "post_fail_count": 0,
     "fail_reasons": [],
     "shortfall_reason": "목표 3건 중 3건 전부 부족(0건 게시). WebSearch로 확인된 후보는 전부 보도 시점이 24~48시간 신선도 기준을 명백히 초과하거나(2025년 6월~2026년 11월) 날짜·연도가 불확정이었음. WebFetch·curl이 뉴스·정부 호스트(news.mtn.co.kr, cleanup.seoul.go.kr)에서 여전히 차단되어 1차 소스 원문으로 보도일자·세부사실을 직접 확정하는 작업이 불가능했음. 추측 게시 금지 원칙(지시 3번) 및 품질 낮은·불확정 기사로 억지로 채우지 않는다는 원칙(지시 2번)에 따라 0건으로 정상 종료함. 8일 연속(2026-11-28~12-05) 뉴스 0건, 22일 연속(2026-11-14~12-05) 정비몽땅 공고 0건 게시 지속. 전일(12-04) 실행에서 이미 PushNotification으로 1주일 이상 지속된 구조적 차단(세션 네트워크 정책 allowed_hosts=[])을 대장에게 보고했고 원인·해결 방법에 변동이 없어, 중복 알림을 피하기 위해 본 실행은 PushNotification을 발송하지 않고 로그로만 기록함. update_environment 재시도는 자동 실행 세션에서 반복 거부가 확인된 바 있어 본 실행에서는 재시도하지 않음(대장이 'Run now'로 직접 실행하며 승인하거나 Settings에서 직접 호스트를 등록해야 해제됨).",
-    "commit_sha": "PENDING",
+    "commit_sha": "67b538080",
     "pushed_branch": "backup-bitseum-rebrand-20260824",
     "deploy_status": "해당 없음 — 게시 0건으로 배포 대상 변경사항 없음(로그 파일만 커밋). 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
     "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음, 본 작업에서 데이터 파일 변경 없음). 신규 게시 항목이 없어 downloads/*.html 생성, fileMap/newsFileMap 등록 작업 자체가 발생하지 않음. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음.",
