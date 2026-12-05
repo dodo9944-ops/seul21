@@ -4263,5 +4263,48 @@
       "posted_announcement_ids": [],
       "note": "22일 연속(11/14~12/05) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 자동 실행(스케줄) 세션에는 승인자가 없어 update_environment 재요청은 본 실행에서 시도하지 않음(전 2회 모두 거부됨: 'nobody is present on this routine run'). 대장이 'Run now'로 직접 이 작업을 실행하며 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr 등을 직접 등록해주면 해제 가능 — 8일 연속(11/28~12/05) 뉴스 게시 0건, 22일 연속 공고 게시 0건 지속 중."
     }
+  },
+  {
+    "run_at_kst": "2026-12-06 06:35",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch(extended 2건 + standard 5건, 총 7건 질의)로 재개발·재건축·정비사업 관련 뉴스를 폭넓게 검색(2026년 12월 3~5일 최신 뉴스, 도시정비법·재초환·모아타운·신속통합기획·조합설립인가, 재건축 시공사 선정·관리처분계획·공사비·분담금, 국토부·서울시 보도자료, 법원 판결, 공사비 검증·HUG·이주비 보증, 반포주공1단지 분양가 재심의). WebFetch는 여전히 전 외부 뉴스 호스트에서 getaddrinfo ENOTFOUND(세션 네트워크 허용 목록 외부)로 차단되어 1차 소스 직접 열람이 불가능했으나, WebSearch 서버측 색인이 복수 매체(이뉴스24·메트로신문·세아경제·서플, 서울신문·이투데이·헤럴드경제 등)의 날짜 일치 교차확인을 제공한 2건에 대해서는 사실관계를 확정할 수 있었음. curl -sS -A Mozilla/5.0 로 cleanup.seoul.go.kr 접속 시도 — agent-proxy가 'CONNECT tunnel failed, response 403'으로 즉시 차단 확인(23일 연속, 2026-11-14~2026-12-06). get_environment로 세션 네트워크 정책 재조회 — allowed_hosts=[](limited 정책) 동일. update_environment로 cleanup.seoul.go.kr 등 10개 호스트 허용을 요청했으나 'nobody is present on this routine run'으로 즉시 거부됨(3회 연속 동일 거부).",
+    "candidate_articles_reviewed": 11,
+    "candidates_excluded_as_duplicate_or_stale": [
+      "반포주공1단지 1·2·4주구 일반분양가 심사위원회 12월 4일 재심의 — 재심의 '예정' 보도만 확인되고 실제 확정 분양가·결과는 WebFetch 차단으로 확인 불가하여 추측 게시 금지 원칙에 따라 제외",
+      "서울시 제24차 정비사업 통합심의위원회 내방역·오류동 현대연립·반포동 삼호가든5차 조건부 의결(한국사회복지저널 단독 보도 추정) — 교차검색 결과 '제24차' 회차·내방역·오류동 현대연립 건 모두 타 매체로 확인되지 않아(서울시 공개 자료상 최근 회차는 14차까지만 확인) 단일 출처·미확인 사실로 판단, 신뢰도 기준 미달로 제외",
+      "국토부-서울시 조합원 지위양도·재초환 완화 공방(코리안센터 등) — 11월 24일 국무회의 계기 보도로 기존 등록분(news1126a)과 사실관계 중복되어 제외",
+      "공사비 검증 효과(부동산원, 조합 부담 1.3조 절감) — 2026년 10월 15일 보도로 신선도 기준 초과하여 제외"
+    ],
+    "final_selected": [
+      {
+        "id": "news1206a",
+        "title": "서울시, 첫 정비사업 자치구 종합평가…송파구 최우수·모범조합 10곳 선정",
+        "source": "이뉴스24 외 3개 매체 교차확인",
+        "url": "https://www.inews24.com/view/2033433",
+        "report_date": "2026-12-03"
+      },
+      {
+        "id": "news1206b",
+        "title": "현대건설, 압구정3구역과 5.5조원 공사도급계약 체결…국내 정비사업 역대 최대 규모",
+        "source": "서울신문 외 2개 매체 교차확인",
+        "url": "https://seoul.co.kr/news/economy/estate/2026/12/04/20261204500227",
+        "report_date": "2026-12-04"
+      }
+    ],
+    "post_success_count": 2,
+    "post_fail_count": 0,
+    "fail_reasons": [],
+    "shortfall_reason": "목표 3건 중 2건 게시, 1건 부족. 3번째 후보(서울시 제24차 통합심의위 조건부의결 3건)는 단일 출처(한국사회복지저널 추정)만 확인되고 교차검색으로 회차·사업명을 재확인할 수 없어, 추측 게시 금지 원칙(지시 3번) 및 품질 낮은·불확정 기사로 억지로 채우지 않는다는 원칙(지시 2번)에 따라 제외하고 2건만 게시함. 8일 연속(2026-11-28~12-05) 뉴스 0건 지속 상태를 오늘 2건 게시로 일부 해소함.",
+    "commit_sha": "PENDING_FILL_AFTER_COMMIT",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과. downloads/news_20261206a.html·news_20261206b.html 생성 확인. pages/library.html fileMap에 news1206a·news1206b 등록 확인. index.html newsFileMap에 news1206a·news1206b 등록 확인. mock-data.js?v=20261127a → 20261206a 전체 49개 HTML 일괄 동기화(잔존 구버전 0건). 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 agent-proxy가 'CONNECT tunnel failed, response 403'으로 즉시 차단 확인(23일 연속, 2026-11-14~2026-12-06).",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "note": "23일 연속(11/14~12/06) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 본 실행에서 update_environment로 cleanup.seoul.go.kr 등 10개 호스트의 allowed_hosts 등록을 직접 요청했으나 'The update_environment call needs a person's approval, and nobody is present on this routine run'으로 즉시 거부됨(3회 연속 동일 거부, 2026-12-04·05·06). 해제를 위해서는 대장이 'Run now'로 직접 이 작업을 실행하며 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경(env_01FNnpmQFdEjytbBxHkd6zjo)의 allowed_hosts에 cleanup.seoul.go.kr 등을 직접 등록해야 함 — 자동 실행 세션에서의 재시도는 더 이상 효과가 없음이 3회 연속 확인됨."
+    }
   }
 ]
