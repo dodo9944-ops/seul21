@@ -4295,7 +4295,7 @@
     "post_fail_count": 0,
     "fail_reasons": [],
     "shortfall_reason": "목표 3건 중 2건 게시, 1건 부족. 3번째 후보(서울시 제24차 통합심의위 조건부의결 3건)는 단일 출처(한국사회복지저널 추정)만 확인되고 교차검색으로 회차·사업명을 재확인할 수 없어, 추측 게시 금지 원칙(지시 3번) 및 품질 낮은·불확정 기사로 억지로 채우지 않는다는 원칙(지시 2번)에 따라 제외하고 2건만 게시함. 8일 연속(2026-11-28~12-05) 뉴스 0건 지속 상태를 오늘 2건 게시로 일부 해소함.",
-    "commit_sha": "PENDING_FILL_AFTER_COMMIT",
+    "commit_sha": "cbba0ca4b",
     "pushed_branch": "backup-bitseum-rebrand-20260824",
     "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
     "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과. downloads/news_20261206a.html·news_20261206b.html 생성 확인. pages/library.html fileMap에 news1206a·news1206b 등록 확인. index.html newsFileMap에 news1206a·news1206b 등록 확인. mock-data.js?v=20261127a → 20261206a 전체 49개 HTML 일괄 동기화(잔존 구버전 0건). 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(추가만 수행).",
