@@ -4306,5 +4306,54 @@
       "posted_announcement_ids": [],
       "note": "23일 연속(11/14~12/06) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 본 실행에서 update_environment로 cleanup.seoul.go.kr 등 10개 호스트의 allowed_hosts 등록을 직접 요청했으나 'The update_environment call needs a person's approval, and nobody is present on this routine run'으로 즉시 거부됨(3회 연속 동일 거부, 2026-12-04·05·06). 해제를 위해서는 대장이 'Run now'로 직접 이 작업을 실행하며 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경(env_01FNnpmQFdEjytbBxHkd6zjo)의 allowed_hosts에 cleanup.seoul.go.kr 등을 직접 등록해야 함 — 자동 실행 세션에서의 재시도는 더 이상 효과가 없음이 3회 연속 확인됨."
     }
+  },
+  {
+    "run_at_kst": "2026-12-07 06:35",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch(standard 5건 + extended 2건, 총 7건 질의)로 재개발·재건축·정비사업 관련 뉴스를 폭넓게 검색(2026년 12월 5~7일 최신 뉴스, 모아타운·신속통합기획·조합설립인가, 국토부·서울시 정책, 재건축 시공사 선정·공사비·용적률·분담금 갈등, 도시정비법·소규모주택정비법 개정, 서울시 통합심의위원회). WebFetch는 이번 실행에서도 hankyung.com·housingwatch.co.kr·asiae.co.kr 등 모든 외부 뉴스 호스트에서 getaddrinfo ENOTFOUND(세션 네트워크 허용 목록 외부)로 차단되어 1차 소스 직접 열람이 불가능했으나, WebSearch 서버측 색인이 복수 매체 교차확인을 제공한 3건에 대해서는 사실관계를 확정할 수 있었음.",
+    "candidate_articles_reviewed": 9,
+    "candidates_excluded_as_duplicate_or_stale": [
+      "한국경제 '12월까지 정비사업 수주전…삼성·현대 14조원대, GS 11조원 전망' — 보도 수치(14조/11조)를 타 매체로 교차검색했으나 확인되지 않고(9월 기준 집계는 현대 10조·삼성 7.3조·GS 5.5조로 다른 수치) 신선도도 12/2자로 다소 낮아, 추측 게시 금지 원칙(지시 3번)에 따라 제외",
+      "경주 동천동 북천마을 재개발 정비구역 지정 — 서울·수도권 정비사업 실무 관련성이 낮고(지방 소규모 사업지, 7순위 수준) 3건 선정 범위에서 우선순위가 낮아 제외",
+      "대구 달서구 성당우방아파트 재건축 공사계약(서한, 1,642억원) — 지방 개별 공시 사안으로 실무 중요도가 상대적으로 낮아 제외"
+    ],
+    "final_selected": [
+      {
+        "id": "news1207a",
+        "title": "서울시, 서초·구로 정비사업 3곳 통합심의 통과…1,101가구 공급 추진(제24차 통합심의위)",
+        "source": "경인방송 외 2개 매체(서프라이즈뉴스·도민연합뉴스) 교차확인",
+        "url": "https://news.ifm.kr/news/articleView.html?idxno=486387",
+        "report_date": "2026-12-04"
+      },
+      {
+        "id": "news1207b",
+        "title": "GS건설, 여의도 삼익 이어 은하 재건축도 따내…쌍둥이 단지 1조700억원 수주",
+        "source": "뉴스1 외 2개 매체(아주경제·하우징워치) 교차확인",
+        "url": "https://www.news1.kr/realestate/general/6377501",
+        "report_date": "2026-12-06"
+      },
+      {
+        "id": "news1207c",
+        "title": "노원 상계주공12단지도 재건축 시동…신통기획 동의율 50% 목표",
+        "source": "아시아경제 단독(교차확인 매체 미확인, 전자동의율 등 세부 수치가 구체적이고 신통기획 제도 설명과 일치해 단일 출처로 게시)",
+        "url": "https://view.asiae.co.kr/article/2026120610103631715",
+        "report_date": "2026-12-06"
+      }
+    ],
+    "post_success_count": 3,
+    "post_fail_count": 0,
+    "fail_reasons": [],
+    "shortfall_reason": "목표 3건 전부 게시 완료. 참고: news1207a(서울시 제24차 통합심의위)는 2026-12-06 실행 로그에서 '단일 출처(한국사회복지저널 추정)·회차 미확인'으로 제외됐던 후보이나, 금일 실행에서 경인방송·서프라이즈뉴스·도민연합뉴스 3개 매체가 '제24차'·'내방역'·'삼호가든5차'·'오류동 현대연립'·'1,101가구' 등 세부사실을 모두 일치되게 보도한 것을 확인하여 신뢰도 기준을 충족, 금일 게시로 전환함.",
+    "commit_sha": "PENDING",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과. downloads/news_20261207a.html·news_20261207b.html·news_20261207c.html 생성 확인. pages/library.html fileMap에 news1207a·news1207b·news1207c 등록 확인. index.html newsFileMap에 news1207a·news1207b·news1207c 등록 확인. mock-data.js?v=20261206a → 20261207a 전체 49개 HTML 일괄 동기화(잔존 구버전 0건). 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 agent-proxy가 'CONNECT tunnel failed, response 403'으로 즉시 차단 확인(24일 연속, 2026-11-14~2026-12-07).",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "note": "24일 연속(11/14~12/07) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 직전 3회(12/04·05·06) update_environment 요청이 모두 'nobody is present on this routine run'으로 거부된 바 있어, 자동 실행 세션에서의 재시도는 효과가 없음이 이미 확인된 상태. 금일은 추가 재시도를 생략하고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 'Run now'로 직접 이 작업을 실행하며 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경(env_01FNnpmQFdEjytbBxHkd6zjo)의 allowed_hosts에 cleanup.seoul.go.kr 등을 직접 등록해야 함."
+    }
   }
 ]
