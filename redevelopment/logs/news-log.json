@@ -4344,7 +4344,7 @@
     "post_fail_count": 0,
     "fail_reasons": [],
     "shortfall_reason": "목표 3건 전부 게시 완료. 참고: news1207a(서울시 제24차 통합심의위)는 2026-12-06 실행 로그에서 '단일 출처(한국사회복지저널 추정)·회차 미확인'으로 제외됐던 후보이나, 금일 실행에서 경인방송·서프라이즈뉴스·도민연합뉴스 3개 매체가 '제24차'·'내방역'·'삼호가든5차'·'오류동 현대연립'·'1,101가구' 등 세부사실을 모두 일치되게 보도한 것을 확인하여 신뢰도 기준을 충족, 금일 게시로 전환함.",
-    "commit_sha": "PENDING",
+    "commit_sha": "5c031fd34",
     "pushed_branch": "backup-bitseum-rebrand-20260824",
     "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
     "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과. downloads/news_20261207a.html·news_20261207b.html·news_20261207c.html 생성 확인. pages/library.html fileMap에 news1207a·news1207b·news1207c 등록 확인. index.html newsFileMap에 news1207a·news1207b·news1207c 등록 확인. mock-data.js?v=20261206a → 20261207a 전체 49개 HTML 일괄 동기화(잔존 구버전 0건). 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(추가만 수행).",
