@@ -4389,7 +4389,7 @@
     "post_fail_count": 0,
     "fail_reasons": [],
     "shortfall_reason": "목표 3건 중 2건만 게시. 검증을 통과한 기사가 2건뿐이었음 — 인천 가정·가좌동 재개발구역 지정 건은 재검증 중 근거 불충분으로 완전 제외됐고, 참여연대 토론회 건은 1차 소스 접근 차단으로 사실관계를 확정하지 못해 제외됨. 품질 낮은 기사로 3건을 억지로 채우지 않는다는 지시 2번 원칙에 따라 2건만 게시.",
-    "commit_sha": "(아래 docs 보정 커밋에서 기록)",
+    "commit_sha": "5402849ce",
     "pushed_branch": "backup-bitseum-rebrand-20260824",
     "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
     "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과. downloads/news_20261208a.html·news_20261208b.html 생성 확인. pages/library.html fileMap에 news1208a·news1208b 등록 확인. index.html newsFileMap에 news1208a·news1208b 등록 확인. mock-data.js?v=20261207a → 20261208a 전체 49개 HTML 일괄 동기화(잔존 구버전 0건). 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(추가만 수행).",
