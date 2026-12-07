@@ -4355,5 +4355,50 @@
       "posted_announcement_ids": [],
       "note": "24일 연속(11/14~12/07) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 직전 3회(12/04·05·06) update_environment 요청이 모두 'nobody is present on this routine run'으로 거부된 바 있어, 자동 실행 세션에서의 재시도는 효과가 없음이 이미 확인된 상태. 금일은 추가 재시도를 생략하고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 'Run now'로 직접 이 작업을 실행하며 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경(env_01FNnpmQFdEjytbBxHkd6zjo)의 allowed_hosts에 cleanup.seoul.go.kr 등을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-08 06:36",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch(standard 약 20건 + extended 4건, 총 24건 질의)로 재개발·재건축·정비사업 관련 뉴스를 폭넓게 검색(2026년 12월 7~8일 최신 뉴스, 신속통합기획·모아타운·조합설립인가, 국토부·서울시 정책, 재건축 시공사 선정·공사비·분양가·용적률·분담금, 도시정비법 개정, 통합심의위원회, 법원 판결). WebFetch는 이번 실행에서도 peoplepower21.org·www.hankyung.com·biz.heraldcorp.com·news.sbs.co.kr 등 모든 외부 뉴스 호스트에서 getaddrinfo ENOTFOUND(세션 네트워크 허용 목록 외부)로 차단되어 1차 소스 직접 열람이 불가능했음. 이에 따라 WebSearch 서버측 색인 결과만으로 사실관계를 교차검증했으며, 검증 과정에서 '인천 서구 가정동·가좌동 재개발구역 지정(3,400세대)' 1건은 추가 검색 결과 반대 취지의 다른 보도(주민 반대로 사업 추진 포기)만 확인되고 최초 요약을 뒷받침하는 근거를 찾지 못해 추측 게시 금지 원칙(지시 3번)에 따라 후보에서 완전히 제외함.",
+    "candidate_articles_reviewed": 11,
+    "candidates_excluded_as_duplicate_or_stale": [
+      "인천 서구 가정동·가좌동 재개발구역 지정(3,400세대) — 최초 검색 요약과 달리 재검증 검색에서 '주민 반대로 사업 추진 포기'(2026년 5월 보도)만 확인되고 지정 고시 자체를 뒷받침하는 근거를 찾지 못해 사실관계 미확정으로 완전 제외(추측 게시 금지 원칙)",
+      "서울시 자치구 종합평가(송파구 최우수 등) — news1206a로 이미 게시된 내용과 동일 사안(중복)",
+      "GS건설 여의도 삼익·은하 재건축 1조700억 수주 — news1207b로 이미 게시된 내용과 동일 사안(중복)",
+      "참여연대 계열 민생희망본부의 재개발 동의율 75→70% 완화 반대 토론회(12월 7일 추정) — peoplepower21.org 직접 열람이 네트워크 차단으로 불가능하고, 교차검색에서도 토론회 일시·발언 내용을 뒷받침하는 별도 매체 보도를 찾지 못해 사실관계 미확정으로 제외",
+      "정비사업 초기사업비 특판대출(연 1%, 12월 31일 마감) 안내 — 특정 일자의 신규 보도가 아닌 기존 운영 중인 정책의 마감 안내성 정보로, 보도 시점이 뒤섞여 있어(1월·5월·11월 기사 혼재) 금일 신규 기사로 보기 어려워 제외",
+      "목동8단지 시공사 선정 총회(12월 12일 예정) — 아직 발생하지 않은 미래 일정으로 확정 보도가 아니어서 제외"
+    ],
+    "final_selected": [
+      {
+        "id": "news1208a",
+        "title": "현대건설, '1.1조원' 마천5구역 재개발 수주…'디에이치' 깃발 꽂았다",
+        "source": "헤럴드경제 외 2개 매체(투데이코리아·매일일보) 교차확인",
+        "url": "https://biz.heraldcorp.com/article/10961442",
+        "report_date": "2026-12-07"
+      },
+      {
+        "id": "news1208b",
+        "title": "반포주공1단지 분양가 재심의 끝 평당 9,768만원 확정…분상제 단지 역대 최고가",
+        "source": "머니투데이방송(MTN) · 코리안센터 교차확인",
+        "url": "https://news.mtn.co.kr/article/2026120416441438796",
+        "report_date": "2026-12-04"
+      }
+    ],
+    "post_success_count": 2,
+    "post_fail_count": 0,
+    "fail_reasons": [],
+    "shortfall_reason": "목표 3건 중 2건만 게시. 검증을 통과한 기사가 2건뿐이었음 — 인천 가정·가좌동 재개발구역 지정 건은 재검증 중 근거 불충분으로 완전 제외됐고, 참여연대 토론회 건은 1차 소스 접근 차단으로 사실관계를 확정하지 못해 제외됨. 품질 낮은 기사로 3건을 억지로 채우지 않는다는 지시 2번 원칙에 따라 2건만 게시.",
+    "commit_sha": "(아래 docs 보정 커밋에서 기록)",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과. downloads/news_20261208a.html·news_20261208b.html 생성 확인. pages/library.html fileMap에 news1208a·news1208b 등록 확인. index.html newsFileMap에 news1208a·news1208b 등록 확인. mock-data.js?v=20261207a → 20261208a 전체 49개 HTML 일괄 동기화(잔존 구버전 0건). 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 연결 자체가 거부됨(curl exit 56, recv failure — agent-proxy 차단, 25일 연속 2026-11-14~2026-12-08).",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "note": "25일 연속(11/14~12/08) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 직전 수차례 자동실행 세션에서의 update_environment 요청이 'nobody is present on this routine run' 등으로 거부되어 왔으므로, 금일은 추가 재시도를 생략하고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr 을 직접 등록해야 함."
+    }
   }
 ]
