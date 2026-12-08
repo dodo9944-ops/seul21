@@ -4400,5 +4400,45 @@
       "posted_announcement_ids": [],
       "note": "25일 연속(11/14~12/08) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 직전 수차례 자동실행 세션에서의 update_environment 요청이 'nobody is present on this routine run' 등으로 거부되어 왔으므로, 금일은 추가 재시도를 생략하고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr 을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-09 06:39",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch(standard 약 20건 + extended 1건, 총 21건 질의)로 재개발·재건축·정비사업 관련 뉴스를 폭넓게 검색(국토부·서울시 정책, 신속통합기획·모아타운·조합설립인가, 시공사 선정·공사비·분담금·분양가, 용적률·공공기여, 재초환·1기 신도시, 법원 판결, 조합 비리). WebFetch는 이번 실행에서도 news.seoul.go.kr·www.surprisenews.kr 등 모든 외부 뉴스 호스트에서 getaddrinfo ENOTFOUND(세션 네트워크 허용 목록 외부)로 차단되어 1차 소스 직접 열람이 불가능했으며, WebSearch 서버측 색인 결과만으로 사실관계를 교차검증했다. 검증 과정에서 다수 후보가 탈락했다: 'GS건설 도시정비 누적 8조9572억 11년만 최대'는 사가정역 도심복합사업+여의도 삼익·은하 수주라는 동일 사건으로 news1207b(뉴스1, 12.06 보도)가 이미 다룬 사안이라 중복 게시 금지 원칙(지시 6번)에 따라 제외. '대우건설 정비사업 수주 8조원 돌파'(아시아투데이)는 재검증 검색에서 원문을 전혀 찾지 못했고 오히려 상충하는 수치(11.3 기준 5조 돌파, 연간목표 6조)만 확인되어 추측 게시 금지 원칙에 따라 완전 제외. '10조 클럽 빅3시대'·'목송분광 6만가구 수주전'(아주경제)도 재검증에서 원문과 핵심 수치('10조 클럽', '6만가구', '목송분광'의 의미)를 뒷받침하는 근거를 찾지 못해 제외. 두산건설 수주 건수(13 vs 17개 사업장)도 매체 간 수치가 불일치해 제외. 내방역 통합심의(제24차)·주택법 시행령 리모델링 동의율 완화·HF 이주비 보증 확대 등은 이미 news1207a·news1122a·news1120a로 선게시된 사안이어서 후보에서 제외.",
+    "candidate_articles_reviewed": 14,
+    "candidates_excluded_as_duplicate_or_stale": [
+      "GS건설 도시정비 누적 수주 8조9572억·11년만 최대(헤럴드경제·코리안센터 계열) — 사가정역 도심복합사업+여의도 삼익·은하 수주와 동일 사건으로 news1207b(뉴스1, 2026.12.06 보도)가 이미 게시. 같은 사건의 다른 매체 보도이므로 중복 게시 금지 원칙에 따라 제외",
+      "대우건설 정비사업 수주 8조원 돌파 신기록(아시아투데이 추정) — 재검증 검색에서 원문을 찾지 못했고, 오히려 11월 3일 기준 '누적 5조원 돌파'·연간목표 '6조원' 보도만 확인되어 8조원 수치의 사실관계를 확정할 수 없어 완전 제외(추측 게시 금지 원칙)",
+      "10조 클럽도 빅3 시대…현대·삼성·GS 정비사업 싹쓸이 — 재검증에서 '10조 클럽' 표현 및 최신(12월) 순위 수치의 원문 근거를 찾지 못해 제외",
+      "[2027 정비사업 판도] 목송분광 6만가구 수주전 — 재검증에서 원문을 찾지 못했고 '목송분광'·'6만가구'의 의미를 뒷받침하는 근거 부재로 제외",
+      "두산건설 올해 신규 수주 6조원 눈앞(이투데이) — 사업장 수가 매체별로 13개/17개로 불일치해 정확한 수치를 확정하지 못해 제외",
+      "서초·구로 통합심의(내방역·삼호가든5차·오류동현대연립) — news1207a(경인방송, 2026.12.04 보도)로 이미 게시된 동일 사안(제24차 통합심의위)이라 중복 제외",
+      "리모델링 동의율 75%→70% 완화(주택법 시행령) — news1122a로 이미 게시된 동일 사안이라 중복 제외",
+      "주금공 동일기업 보증한도 확대·정비사업 이주비 보증 — news1120a로 이미 게시된 동일 사안이라 중복 제외"
+    ],
+    "final_selected": [
+      {
+        "id": "news1209a",
+        "title": "국토부, 공사비 분쟁 전담 \"정비사업 중재위원회\" 신설 추진 — 확정판결급 효력, 도시정비법 개정 12월 발의",
+        "source": "머니투데이방송(MTN) 2026.11.27 보도 (교차확인: 아시아경제 2026.08.18, 월간도시)",
+        "url": "https://news.mtn.co.kr/article/2026112718014581811",
+        "report_date": "2026-11-27"
+      }
+    ],
+    "post_success_count": 1,
+    "post_fail_count": 0,
+    "fail_reasons": [],
+    "shortfall_reason": "목표 3건 중 1건만 게시. 최근 24~48시간 이내 기사 중 검증을 통과한 신규 사안이 거의 없었음 — 12월 들어 보도된 주요 재건축·재개발 수주/행정 사안은 전일까지의 자동수집 세션(news1206~news1208)이 이미 선점해 게시했고, 그 외 발견된 후보(GS건설 11년만 최대, 대우건설 8조 돌파, 10조클럽, 목송분광, 두산건설 등)는 재검증 과정에서 각각 '이미 게시된 사건과 동일'(중복) 또는 '원문 근거 미확인·매체 간 수치 불일치'(사실관계 미확정)로 전부 제외됨. 품질 낮은 기사로 3건을 억지로 채우지 않는다는 지시 2번 원칙에 따라, 다소 날짜가 지났지만(2026.11.27, 8.13대책 후속) 국토부 정책 추진 사안으로 복수 매체 교차확인이 가능했던 공사비 중재위원회 신설 건 1건만 게시.",
+    "commit_sha": "PENDING",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과. downloads/news_20261209a.html 생성 확인. pages/library.html fileMap에 news1209a 등록 확인. index.html newsFileMap에 news1209a 등록 확인. mock-data.js?v=20261208a → 20261209a 전체 49개 HTML 일괄 동기화(잔존 구버전 0건). 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 연결 자체가 거부됨(curl exit 56, CONNECT tunnel failed response 403 — agent-proxy 차단, 26일 연속 2026-11-14~2026-12-09).",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "note": "26일 연속(11/14~12/09) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr 을 직접 등록해야 함."
+    }
   }
 ]
