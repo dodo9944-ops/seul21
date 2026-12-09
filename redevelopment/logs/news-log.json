@@ -4440,5 +4440,32 @@
       "posted_announcement_ids": [],
       "note": "26일 연속(11/14~12/09) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr 을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-10 06:33",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch(standard 11건)로 재개발·재건축·정비사업 관련 뉴스를 폭넓게 검색(시공사 선정·수주, 신속통합기획·조합설립인가, 국토부 도시정비법 개정·공사비 중재, 모아타운·가로주택정비사업, 법원 판결, 용적률·분담금·HUG·이주비, 서계통합구역 GS건설·대우건설 수주전, 압구정·반포 시공사 선정, 하우징헤럴드·뉴스1·건설경제 등 매체 특정 검색 포함). WebFetch로 supple.kr 원문 확인 시도 — getaddrinfo ENOTFOUND(세션 네트워크 허용 목록 외부)로 즉시 차단 확인. 검색 결과 상당수가 이미 news1206~news1209로 선게시된 동일 사건(여의도 삼익·은하 GS건설 수주, 현대건설 마천5구역, 반포주공1단지 분양가, 국토부 정비사업 중재위원회, 상계주공12단지 신통기획, 서초·구로 통합심의)의 재인용이었고, 그 외 발견된 후보(서계통합구역 GS건설·대우건설 2파전)는 11월 10~11일 보도로 신선도 기준을 명백히 초과했을 뿐 아니라 '입찰 참여 여부 연말 내부보고 후 결정, 조합은 내년 초 시공사 선정 공고 예정'인 미확정 사안이라 확정된 사실관계가 없어 제외. 24~48시간 이내 신선하고 중복이 아닌 기사는 발견되지 않음.",
+    "candidate_articles_reviewed": 3,
+    "candidates_excluded_as_duplicate_or_stale": [
+      "여의도 은하·삼익아파트 GS건설 수의계약 수주(약 1조700억원) — news1207b(뉴스1, 2026.12.06 보도)로 이미 게시된 동일 사건의 재인용이라 중복 제외",
+      "현대건설 마천5구역 재개발 수주(1조1148억원, 디에이치) — news1208a(헤럴드경제, 2026.12.07 보도)로 이미 게시된 동일 사건이라 중복 제외",
+      "서계통합구역(용산) GS건설·대우건설 2파전 — 2026.11.10~11 보도로 신선도 기준 초과. 또한 '연말 내부보고 후 입찰 참여 결정, 조합은 내년 초 선정공고 예정'인 미확정 사안으로 확정 사실관계가 없어 추측 게시 금지 원칙(지시 3번)에 따라 제외"
+    ],
+    "final_selected": [],
+    "post_success_count": 0,
+    "post_fail_count": 0,
+    "fail_reasons": [],
+    "shortfall_reason": "목표 3건 중 3건 전부 부족(0건 게시). WebSearch로 확인된 후보는 전부 이미 선게시된 사건의 재인용(중복)이거나, 보도 시점이 신선도 기준(24~48시간)을 초과했거나, 아직 확정되지 않은 진행 중 사안(입찰 참여 여부 미정)이었음. 품질 낮은·불확정 기사로 억지로 3건을 채우지 않는다는 원칙(지시 2번) 및 중복 게시 금지 원칙(지시 6번)에 따라 0건으로 정상 종료함. 전일(12-09) 1건 게시 후 1일 연속 0건.",
+    "commit_sha": "PENDING",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 게시 0건으로 배포 대상 변경사항 없음(로그 파일만 커밋). 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음, 본 작업에서 데이터 파일 변경 없음). 신규 게시 항목이 없어 downloads/*.html 생성, fileMap/newsFileMap 등록 작업 자체가 발생하지 않음. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음.",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 agent-proxy가 'CONNECT tunnel failed, response 403'(no rule or network setting allows this host)로 즉시 차단 확인(27일 연속, 2026-11-14~2026-12-10).",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "note": "27일 연속(11/14~12/10) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr 을 직접 등록해야 함."
+    }
   }
 ]
