@@ -4467,5 +4467,41 @@
       "posted_announcement_ids": [],
       "note": "27일 연속(11/14~12/10) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr 을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-11 06:36",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch(standard/extended 다수)로 재개발·재건축·정비사업 관련 뉴스를 폭넓게 검색(국토부·서울시 정책, 시공사 선정 동향, 공사비 분쟁·검증, 모아타운·신속통합기획, 조합 비리·소송, 장위9구역 공공재개발, 대전시 정비기본계획 변경 등 다수 주제). WebFetch는 fntimes.com·housingherald.co.kr·daily.hankooki.com·news.mtn.co.kr·view.asiae.co.kr·ceoscoredaily.com·biz.heraldcorp.com 등 뉴스 사이트 전부에서 getaddrinfo ENOTFOUND(세션 네트워크 허용 목록 외부)로 즉시 차단 확인 — 원문 본문 직접 확인 불가, WebSearch 자체 요약·인용문만으로 기사 내용을 교차확인함.",
+    "candidate_articles_reviewed": 4,
+    "candidates_excluded_as_duplicate_or_stale": [
+      "하우징헤럴드 12월 시공자 선정 동향(목동8단지·신월시영 12/12 총회, 독산2구역·하안주공12단지 등) — 아직 결과가 확정되지 않은 예정 사안이라 미확정 사안으로 제외",
+      "성수2지구 DL이앤씨 시공사 선정(2조137억원, 아크로성수) — 2026.11.21 총회/11.23 보도로 신선도 기준(24~48시간) 초과",
+      "대전시 '2030 대전 도시주거환경정비기본계획' 변경(지역업체 참여지분 50%→30%, 층수규제 완화) — 2026.11.20 고시, 12.1 시행으로 신선도 기준 초과",
+      "현대건설·삼성물산 연말 정비사업 수주 순위 경쟁 — 구체적 신규 사실 없이 기존 수주 건(마천5구역 등 이미 news1208a로 게시)의 누적 집계 갱신에 불과해 제외"
+    ],
+    "final_selected": [
+      {
+        "id": "news1211a",
+        "title": "李 대통령 \"재개발 반쯤 강제로 공공관리 전환하는 방법 연구\"…순차 정비 규제도 지시",
+        "source": "네이트뉴스·아시아경제·한국경제·베이비타임즈 등",
+        "url": "https://m.news.nate.com/view/20261209n36923",
+        "date": "2026-12-09~10"
+      }
+    ],
+    "post_success_count": 1,
+    "post_fail_count": 0,
+    "fail_reasons": [],
+    "shortfall_reason": "목표 3건 중 1건만 게시. 1건은 국토부·서울시 정책 방향(대통령 지시)으로 1순위 기준에 부합하는 신선하고(12/9 발언, 12/10 다수 매체 보도) 중복 없는 기사였으나, 나머지 후보들은 모두 ①아직 결과 미확정인 예정 사안(목동8단지 등 12/12 총회 예정) ②신선도 기준(24~48시간) 초과(성수2지구 11/21, 대전시 고시 11/20) ③기존 게시 기사의 단순 누적 수치 갱신(현대건설 수주 순위)에 해당해 지시 2번(품질 낮은·불확정 기사로 억지로 채우지 않음) 및 6번(중복 게시 방지) 원칙에 따라 제외함.",
+    "commit_sha": "30c45b5a4",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음). downloads/news_20261211a.html 생성 확인. pages/library.html fileMap, index.html newsFileMap에 news1211a 등록 확인(각 1건). mock-data.js?v= 캐시버스터를 로드하는 49개 HTML 전체에서 20261209a→20261211a로 일괄 동기화, 잔존 구버전·미버전 참조 0건. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(신규 1건 추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 agent-proxy가 'CONNECT tunnel failed, response 403'(no rule or network setting allows this host)로 즉시 차단 확인(28일 연속, 2026-11-14~2026-12-11).",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "note": "28일 연속(11/14~12/11) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
+    }
   }
 ]
