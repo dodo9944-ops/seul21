@@ -4503,5 +4503,35 @@
       "posted_announcement_ids": [],
       "note": "28일 연속(11/14~12/11) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-12 06:30",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch(standard/extended 다수)로 재개발·재건축·정비사업 관련 뉴스를 폭넓게 검색(재초환 부담금·부과기한, 국토부·서울시 정책 동향, 시공사 선정, 공사비 갈등·공사비120센터, 모아타운·신속통합기획, 도시정비법 개정안, 판례 등 다수 주제). WebFetch는 news.mtn.co.kr·supple.kr 등 뉴스 사이트에서 getaddrinfo ENOTFOUND(세션 네트워크 허용 목록 외부)로 즉시 차단 확인 — 원문 본문 직접 확인 불가, WebSearch 자체 요약·인용문과 교차확인 매체(YTN·뉴시스·코리안센터 등)만으로 기사 내용을 검증.",
+    "candidates_considered": 9,
+    "selected_articles": [
+      {
+        "id": "news1212a",
+        "title": "재초환 부과기한 확정에 조합들 집단행동…폐지법안도 재등장",
+        "source": "머니투데이방송(MTN) 등",
+        "url": "https://news.mtn.co.kr/article/2026120816174215179",
+        "date": "2026-12-08"
+      }
+    ],
+    "post_success_count": 1,
+    "post_fail_count": 0,
+    "fail_reasons": [],
+    "shortfall_reason": "목표 3건 중 1건만 게시. 1건은 국토부 유권해석으로 재초환 부과기한이 확정되며 전국 조합 집단행동·국회 폐지법안 재발의로 이어진 1순위(국토부 정책 해석)·4순위(분쟁) 복합 사안으로 신선하고 중복 없는 기사였다. 그 외 검토 후보는 ①공공재개발 수수료 1%→3% 한시 인하(국토부·LH, 11/12 발표로 24~48시간 기준 초과) ②서계통합구역 GS·대우 2파전(시공사 선정 공고가 '내년 초'로 아직 결과 미확정) ③서울시 공사비120센터(10/21 운영 개시로 신선도 기준 초과) ④이재명 대통령 공공관리전환 지시(news1211a로 이미 전일 게시, 중복) ⑤도시정비법 개정안 국회 계류(2026년 12월 신규 발의 사실 미확인) 등으로, 지시 2번(품질 낮은·불확정 기사 억지 채움 금지) 및 6번(중복 방지) 원칙에 따라 제외함.",
+    "commit_sha": "1af5c824c",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음). downloads/news_20261212a.html 생성 확인. pages/library.html fileMap, index.html newsFileMap에 news1212a 등록 확인(각 1건). mock-data.js?v= 캐시버스터를 로드하는 49개 HTML 전체에서 20261211a→20261212a로 일괄 동기화, 잔존 구버전·미버전 참조 0건. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(신규 1건 추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 agent-proxy가 'CONNECT tunnel failed, response 403'(no rule or network setting allows this host)로 즉시 차단 확인(29일 연속, 2026-11-14~2026-12-12).",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "note": "29일 연속(11/14~12/12) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
+    }
   }
 ]
