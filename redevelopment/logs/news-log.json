@@ -4533,5 +4533,42 @@
       "posted_announcement_ids": [],
       "note": "29일 연속(11/14~12/12) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-13 06:30",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch(standard/extended 다수)로 정비사업 관련 뉴스를 폭넓게 검색(국토부·서울시 정책, 모아통합기획, 도시정비법 개정, 시공사 선정·공사비 갈등, HUG 융자 특판, 1기신도시, 조합 소송·판결, 세입자 이주대책 등 다수 주제). WebFetch는 bullstory.io(ENOTFOUND)·www.korea.kr(ENOTFOUND)·www.hkbs.co.kr(ENOTFOUND)에서 즉시 차단 확인 — 원문 본문 직접 확인 불가, WebSearch 자체 요약·인용문과 복수 매체 교차확인만으로 기사 내용을 검증.",
+    "candidates_considered": 11,
+    "selected_articles": [
+      {
+        "id": "news1213a",
+        "title": "국토부·금융위 '주택공급 통합지원센터' 11일 출범…수도권 8개 권역 정비사업 전담팀 배치",
+        "source": "뉴스핌 등",
+        "url": "https://www.newspim.com/news/view/20261210000870",
+        "date": "2026-12-10~11"
+      },
+      {
+        "id": "news1213b",
+        "title": "경실련 \"서울 정비사업장 세입자 68%인데 임대물량은 14%\"…주거불안 가중 지적",
+        "source": "뉴스1 등",
+        "url": "https://www.news1.kr/society/incident-accident/6379805",
+        "date": "2026-12-08"
+      }
+    ],
+    "post_success_count": 2,
+    "post_fail_count": 0,
+    "fail_reasons": [],
+    "shortfall_reason": "목표 3건 중 2건만 게시. 검토 후보 중 ①정비사업 초기사업비 융자 특판(연1%, 12/31 기한)은 기반 보도가 5월 기사로 24~48시간 기준 초과 ②대치 디에이치 에델루이 PF 신용공여 중단(1700억)은 실제 사건 시점이 2026년 1~3월로 확인되어 12월 최신 사례가 아님(검색 요약이 날짜를 오인시킬 수 있어 원문 날짜 재확인 후 제외) ③공공재개발 수수료 3%→1% 인하는 11/12 발표로 신선도 기준 초과(전일 로그에서도 동일 사유로 제외) ④모아통합기획 후보지 공모는 상시공모로 특정 12월 마감일 확인 불가 ⑤서울시 통합심의위·도시정비법 개정안 본회의 처리는 2026년 12월 시점 보도 자체를 확인 못함 ⑥상대원2구역 등 시공사 교체 분쟁은 가장 최근 보도가 9월로 신선도 기준 초과. 지시 2번(품질 낮은·불확정 기사 억지 채움 금지) 및 6번(중복 방지, 특히 news1211a·news1212a와의 재초환·공공관리전환 주제 중복) 원칙에 따라 제외함.",
+    "commit_sha": "ef5abead3",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음). downloads/news_20261213a.html, news_20261213b.html 생성 확인. pages/library.html fileMap, index.html newsFileMap에 news1213a·news1213b 각 등록 확인. mock-data.js?v= 캐시버스터를 로드하는 49개 HTML 전체에서 20261212a→20261213a로 일괄 동기화, 잔존 구버전 참조 0건. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(신규 2건 추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 agent-proxy가 'CONNECT tunnel failed, response 403'(no rule or network setting allows this host)로 즉시 차단 확인(30일 연속, 2026-11-14~2026-12-13).",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "note": "30일 연속(11/14~12/13) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
+    }
   }
 ]
