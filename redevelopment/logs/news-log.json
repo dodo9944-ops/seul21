@@ -4600,5 +4600,35 @@
       "posted_announcement_ids": [],
       "note": "31일 연속(11/14~12/14) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-15 06:30",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch(standard/extended 다수, 약 14회)로 정비사업 관련 뉴스를 폭넓게 검색(시공사 선정·해지 총회, 신속통합기획·모아통합기획 후보지, 재초환 12월 부과기한 논란, 도시정비법 개정, 공사비 검증, HUG·PF·이주비 대출, 압구정·여의도·용산 등 다수 주제). WebFetch는 news.mtn.co.kr·news.tf.co.kr·www.dpnews.co.kr 모두 ENOTFOUND(세션 네트워크 허용 목록 외 호스트)로 차단되어 원문 직접 확인 불가, WebSearch 자체 요약·복수 매체(데일리안 3건·디벨로퍼뉴스·하우징타임즈·머니투데이방송) 교차확인으로 사실관계 검증.",
+    "candidates_considered": 7,
+    "selected_articles": [
+      {
+        "id": "news1215a",
+        "title": "성남 상대원2구역 재개발 제4차 임시총회 정족수 미달로 무산…DL이앤씨 세 번째 계약해지 불발",
+        "source": "데일리안 등",
+        "url": "https://www.dailian.co.kr/news/view/1726518",
+        "date": "2026-12-11~12"
+      }
+    ],
+    "post_success_count": 1,
+    "post_fail_count": 0,
+    "fail_reasons": [],
+    "shortfall_reason": "목표 3건 중 1건만 게시. 검토 후보 중 ①신속통합기획 4차 선정위 6곳(독산·대림·쌍문·천호·대조·용두) 추가 선정은 보도 시점이 11/13으로 확인되어 신선도 기준 대폭 초과(검색 결과 요약이 처음에는 '이달 12일'로 보여 혼동했으나 재확인 결과 전월 보도로 판명) ②압구정3구역 현대건설 공사도급계약 조인식(12/4 보도)도 11일 경과로 신선도 기준 초과 ③재건축초과이익환수(재초환) 12월 30일 부과기한 해석 논란·국회 계류 폐지안은 11월 중하순 보도가 최신이며 12월 신규 진전 확인 불가 ④공사비 검증 건수 증가·감액 효과 관련 보도는 모두 9~11월 자료로 12월 신규 보도 없음 ⑤모아주택 조합설립 공공지원(구역당 최대 1억원)은 10월 21일 공고 이후 12월 신규 진전 확인 불가. 지침 2번(품질 낮은·불확정 기사 억지 채움 금지) 및 1번(최근 24~48시간 위주) 원칙에 따라 상대원2구역 1건만 선정함(해당 기사도 12/11~12 보도로 다소 신선도 기준을 초과하나, 전일 자동게시 선례와 유사한 수준이며 실무적 중요도·법적 분쟁 영향이 커 포함).",
+    "commit_sha": "PENDING",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음). downloads/news_20261215a.html 생성 확인. pages/library.html fileMap, index.html newsFileMap에 news1215a 등록 확인. mock-data.js?v= 캐시버스터를 로드하는 49개 HTML 전체에서 20261214a→20261215a로 일괄 동기화, 잔존 구버전·무버전 참조 각 0건. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(신규 1건 추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 agent-proxy가 'CONNECT tunnel failed, response 403'(no rule or network setting allows this host)로 즉시 차단 확인(32일 연속, 2026-11-14~2026-12-15).",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "note": "32일 연속(11/14~12/15) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
+    }
   }
 ]
