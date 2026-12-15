@@ -4630,5 +4630,42 @@
       "posted_announcement_ids": [],
       "note": "32일 연속(11/14~12/15) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-16 06:30",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch(standard/extended 총 10회)로 정비사업 관련 뉴스를 폭넓게 검색(시공사 선정·해지 총회, 신속통합기획·모아통합기획 후보지, 재초환 부과기한, 도시정비법 개정 국회 처리, 공사비 검증·판결, 노원 모아타운 조합설립 등). WebFetch/curl은 news.mtn.co.kr·m.news.nate.com·www.dpnews.co.kr 모두 agent-proxy에서 connect_rejected(세션 네트워크 허용 목록 외 호스트)로 403 차단되어 원문 직접 확인 불가. WebSearch 자체 응답에 포함된 요약과 복수 매체(디벨로퍼뉴스·데일리안·하우징타임즈·파이낸스투데이·헤럴드경제·아시아경제·위클리한국주택경제신문) 교차확인으로 사실관계 검증 후 게시.",
+    "candidates_considered": 6,
+    "selected_articles": [
+      {
+        "id": "news1216a",
+        "title": "신월시영 재건축 시공사로 대우건설 선정…공사비 1조2551억원, 3171세대 '푸르지오'",
+        "source": "디벨로퍼뉴스 등",
+        "url": "https://www.dpnews.co.kr/news/articleView.html?idxno=2960",
+        "date": "2026-12-12~14"
+      },
+      {
+        "id": "news1216b",
+        "title": "천호8구역 재개발 시공사로 두산건설 선정…'위브 더 제니스' 적용, 올해 도시정비 수주 6조원 돌파",
+        "source": "헤럴드경제 등",
+        "url": "https://biz.heraldcorp.com/article/10968362",
+        "date": "2026-12-12~14"
+      }
+    ],
+    "post_success_count": 2,
+    "post_fail_count": 0,
+    "fail_reasons": [],
+    "shortfall_reason": "목표 3건 중 2건만 게시. 검토 후보 중 ①재건축초과이익환수(재초환) 12월 30일 부과기한 관련 국회 유예·폐지 법안 진전은 검색 결과에서 2026년 12월 신규 보도를 확인하지 못해(과거 2014년·2024년 자료만 검색됨) 제외 ②도시정비법 개정안 국회 본회의 통과 여부도 2026년 2월 국토위 대안반영폐기 이후 본회의 처리 기록을 확인하지 못해 제외 ③공사비 검증·판결 관련 보도는 10~11월 자료(대법원 2025다219022 등)만 확인되어 12월 신규 판결 없음으로 판단 제외 ④노원구 상계동 모아타운 3구역 조합설립인가는 보도 시점이 '지난달 26일 인가, 2일 밝힘'으로 표기돼 신선도(24~48시간) 기준 충족 여부가 불명확하여 추측 게시를 피하고 제외 ⑤서울시 신속통합기획 4차 선정위 추가 선정 보도는 날짜가 불명확해(2025년 12월 선정 사례와 혼동 소지) 제외. 지침 2번(품질 낮은·불확정 기사 억지 채움 금지) 원칙에 따라 사실관계가 명확히 교차확인된 신월시영·천호8구역 시공자 선정 2건만 게시.",
+    "commit_sha": "42ec8b073",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음). downloads/news_20261216a.html, news_20261216b.html 생성 확인. pages/library.html fileMap, index.html newsFileMap에 news1216a·news1216b 모두 등록 확인. mock-data.js?v= 캐시버스터를 로드하는 49개 HTML 전체에서 20261215a→20261216a로 일괄 동기화, 잔존 구버전·무버전 참조 각 0건. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(신규 2건 추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 agent-proxy가 'CONNECT tunnel failed, response 403'(no rule or network setting allows this host)로 즉시 차단 확인(33일 연속, 2026-11-14~2026-12-16).",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "note": "33일 연속(11/14~12/16) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
+    }
   }
 ]
