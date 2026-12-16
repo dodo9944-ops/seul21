@@ -4667,5 +4667,36 @@
       "posted_announcement_ids": [],
       "note": "33일 연속(11/14~12/16) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-17 06:30",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch(standard/extended 총 17회)로 정비사업 관련 뉴스를 폭넓게 검색(재개발 조합설립인가, 재건축 시공자 선정 총회, 도시정비법 개정, 모아타운·신속통합기획, 공사비 검증 판결, 재건축초과이익환수 12/30 부과기한, 관리처분계획 인가, 정비구역 지정 권한 이양, 조합원 지위 양도 제한 완화, 이주비 대출 HUG 보증, 시공사 선정 유찰·수의계약, 날짜 특정 검색(2026.12.16/12.17) 등). WebFetch는 www.koreancenter.or.kr·www.molit.go.kr·newsis.com 모두 agent-proxy에서 ENOTFOUND(세션 네트워크 허용 목록 외 호스트)로 접근 불가하여 원문 직접 확인 불가. 신월시영·천호8구역(전일 게시) 이후 24~48시간 이내 신규 보도로 뚜렷하게 확인되는 시공자 선정·조합설립인가·판결 등은 검색에서 포착되지 않음. 유일하게 날짜가 명확히 확인된 신규 사안은 국토교통부가 2026.12.14 행정예고한 「정비사업 계약업무 처리기준」일부개정(안)(공고 제2026-1666호, 예고기간 12.14~12.24)으로, 공고번호·담당부서·예고기간은 두 차례 독립 검색으로 교차확인했으나 구체적 개정 조문은 molit.go.kr 첨부파일(hwpx·pdf)에만 있어 WebFetch 차단으로 확인하지 못함. CLAUDE.md의 '확인된 사실만 쓰고 추측하지 않는다' 원칙에 따라 확인된 사실(공고 존재·번호·기간·목적조항)만 기술하고, 과거 유사 개정 사례(공사비 변동기준 명시, 전자의결 도입)는 '추정일 뿐 확정 아님'으로 명확히 구분 표기하여 게시.",
+    "candidates_considered": 8,
+    "selected_articles": [
+      {
+        "id": "news1217a",
+        "title": "「정비사업 계약업무 처리기준」 일부개정(안) 행정예고…의견제출 12월 24일까지",
+        "source": "국토교통부",
+        "url": "https://www.molit.go.kr/mta/USR/law/m_37141/dtl.jsp?r_id=10224",
+        "date": "2026-12-14"
+      }
+    ],
+    "post_success_count": 1,
+    "post_fail_count": 0,
+    "fail_reasons": [],
+    "shortfall_reason": "목표 3건 중 1건만 게시. 검토한 7개 후보 중 ①재건축초과이익환수(재초환) 반포현대 서초구 179억원 사전통지·12/30 부과기한 확정 보도는 보도 시점이 2026.11.09~11.22로 24~48시간 신선도 기준을 크게 벗어나 제외 ②재건축 조합원 지위 양도 제한 완화 검토(홍지선 국토부 장관 발언)는 가장 최신 보도도 '42일 전' 기사로 확인되어 신선도 미달 및 '검토 중' 단계에 그쳐 제외 ③정비구역 지정 권한 서울시→자치구 이양 논의는 당정협의·서울시 반발이 2026.08~11월 보도로만 확인되고 12월 신규 진전 보도가 없어 제외 ④모아통합기획 후보지 공모(12/31 주민제안 동의율 확보 기한)는 정책 자체가 10~11월 발표분이고 12월 신규 보도가 없어 제외(다만 12/31 마감 임박 사실은 추후 12월 하순 재검토 후보로 보류) ⑤이주비 대출 HUG·HF 보증 신설 논의는 가장 최신 자료가 2026년 8~9월 기사로 12월 진전 확인 불가하여 제외 ⑥정비사업 공사비 검증 관련 대법원 판결은 2026년 10월 30일(분양가상한제, 정비사업 공사비 검증 자체는 아님)·8월(구역 밖 공사비) 사례만 확인되어 12월 신규 판결 없음으로 판단 제외 ⑦시공사 선정 유찰·수의계약 증가 트렌드 기사도 가장 최신이 2026년 7월 보도로 제외. 지침 2번(품질 낮은·불확정 기사 억지 채움 금지, 적합한 기사가 3건보다 적으면 있는 만큼만 게시) 원칙에 따라 공고번호·예고기간이 명확히 교차확인된 국토부 계약업무 처리기준 개정 행정예고 1건만 게시.",
+    "commit_sha": "590f3c5c8",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음). downloads/news_20261217a.html 생성 확인(최근 템플릿 news_20261216b.html 구조 그대로 복사해 제목·본문만 교체). pages/library.html fileMap, index.html newsFileMap에 news1217a 등록 확인. mock-data.js?v= 캐시버스터를 로드하는 49개 HTML 전체에서 20261216a→20261217a로 일괄 동기화, 잔존 구버전·무버전 참조 각 0건. 기존 MOCK.library 항목(총 246건)·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(신규 1건 추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 agent-proxy가 'CONNECT tunnel failed, response 403'(no rule or network setting allows this host)로 즉시 차단 확인(34일 연속, 2026-11-14~2026-12-17).",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "cleanup_posted": [],
+      "note": "34일 연속(11/14~12/17) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
+    }
   }
 ]
