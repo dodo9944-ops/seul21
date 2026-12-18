@@ -4735,5 +4735,51 @@
       "cleanup_posted": [],
       "note": "35일 연속(11/14~12/18) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-19 06:31",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch(standard/extended 총 20회 이상)로 재개발·재건축·정비사업 관련 뉴스를 폭넓게 검색(오늘/이번주 속보, 목동10단지·천호8구역 등 개별 시공사 선정, 국토교통부 도시정비법 개정, 재건축초과이익환수 판결, 모아타운 후보지, HUG 이주비·초기사업비 특판, 공사비 분쟁·소송, 사당21구역 등). cleanup.seoul.go.kr(정비몽땅)은 curl(agent-proxy에서 'connect_rejected, HTTP 403')과 WebFetch(ENOTFOUND) 모두 세션 네트워크 허용 목록 외 호스트로 접근 실패(2026-11-14~2026-12-19, 36일 연속 차단). news.mtn.co.kr·cleanup.seoul.go.kr·search.naver.com 등 원문 페이지도 WebFetch/curl 모두 ENOTFOUND·403으로 직접 접속 불가하여 WebSearch가 반환한 요약만으로 교차확인. 엄격한 24~48시간 이내 보도는 확인되지 않아(사당21구역 신속통합기획 후보지 제외=11/12~17, 성수4지구 입찰지침 논란=6월 등 대부분 과거 보도), 현재 진행 중이며 실무 영향이 큰 두 사안을 선정: ① 재건축초과이익환수제(재초환) 폐지 촉구 집회(2026.12.16, 조합장 삭발)와 반포현대 12월30일 부과 시한 임박(4순위 법원 판결·분쟁 + 6순위 분담금, 가장 최신 보도) ② 서울시 연내 정비사업 3만호 착공 목표 75.8% 달성, 한남3구역 등 18곳 착공 및 잔여 7곳 12월 순차 착공(1순위 서울시 정책, 보도는 11/26이나 12월 중 진행되는 현재 진행형 사안).",
+    "candidates_considered": [
+      "재건축초과이익환수제(재초환) 폐지 촉구 조합장 삭발 집회(전재연, 12/16)·반포현대 12/30 부과시한 임박 — 선정. 2026.12.16 보도로 가장 최신, 4순위(법원판결·분쟁사례)+6순위(분담금) 복합, YTN·MTN·뉴시스·코리안센터 교차확인 완료",
+      "서울시 연내 정비사업 3만호 착공 목표 75.8%·한남3구역 착공·잔여 7곳 12월 순차착공 — 선정. 보도일 2026.11.26로 24~48시간 기준은 초과하나 '12월 중 순차 착공'이라는 현재 진행형 사안이며 1순위(서울시 정책/행정절차) 해당, MTN·더팩트·SBS Biz·서울시 해명자료 교차확인 완료",
+      "사당21구역 재개발 신속통합기획 후보지 제외(서울시 선정위, 반대동의율 27%) — 제외. 결정 시점이 11월 12일, 보도가 11월 17일로 한달 이상 경과해 재초환·착공 2건보다 시의성 낮음",
+      "목동10단지(현대건설)·천호8구역(두산건설)·신월시영(대우건설) 등 시공사 선정 — 제외. 모두 10~12월 12일 이전 총회로 이미 과거 로그(news1214a~1216b)에 게시 완료되었거나 24~48시간 기준 초과",
+      "도시정비법 시행령 개정안(공원녹지·동의철회) — 제외. 전일(news1218a)에 이미 동일 사안 게시 완료, 중복",
+      "HUG 초기사업비 특판(연1%, 12/31 마감) — 제외. 2026년 5월 발표 정책의 마감 임박 안내성 정보로 '뉴스'보다는 정책 리마인더 성격이 강해 품질 기준 미달 판단",
+      "서울고등법원·대법원 재건축초과이익환수 관련 판결, 성수4지구 입찰지침 위반 논란 — 제외. 검색된 판결·분쟁은 모두 11월 이전(최신 6월)이며 12월 신규 진전 미확인"
+    ],
+    "selected_articles": [
+      {
+        "id": "news1219a",
+        "title": "재건축초과이익환수제 폐지 촉구 조합장 삭발 집회…반포현대 12월30일 부과 시한 임박, 전국 79곳 5.3조원",
+        "source": "YTN·MTN 등",
+        "url": "https://www.ytn.co.kr/_ln/0102_202612161630530652",
+        "date": "2026-12-16"
+      },
+      {
+        "id": "news1219b",
+        "title": "서울 정비사업 연내 3만호 착공 목표 75.8% 달성…한남3구역 등 18곳 2만3000가구, 잔여 7곳 12월 순차 착공",
+        "source": "MTN 등",
+        "url": "https://news.mtn.co.kr/article/2026112616142591981",
+        "date": "2026-11-26"
+      }
+    ],
+    "post_success_count": 2,
+    "post_fail_count": 0,
+    "fail_reasons": "없음",
+    "shortfall_reason": "목표 3건 중 2건만 게시. 엄격한 24~48시간 이내 보도 기준을 충족하는 신규·비중복 기사가 추가로 확인되지 않음(검색된 나머지 후보는 모두 과거 로그에 이미 게시됐거나 1개월 이상 경과). CLAUDE.md 지침 2번(품질 낮은 기사로 억지로 채우지 않음) 원칙에 따라 2건만 게시.",
+    "commit_sha": "PENDING",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음). downloads/news_20261219a.html, news_20261219b.html 생성 확인(직전 템플릿 news_20261218a.html 구조 그대로 복사해 제목·본문만 교체). pages/library.html fileMap, index.html newsFileMap에 news1219a/news1219b 등록 확인. mock-data.js?v= 캐시버스터를 로드하는 49개 HTML 전체에서 20261218a→20261219a로 일괄 동기화, 잔존 구버전·무버전 참조 각 0건. 기존 MOCK.library 항목(총 249건)·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(신규 2건 추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 agent-proxy가 'CONNECT tunnel failed, response 403'(no rule or network setting allows this host)로 즉시 차단, WebFetch 재시도도 'getaddrinfo ENOTFOUND cleanup.seoul.go.kr'로 실패 확인(36일 연속, 2026-11-14~2026-12-19).",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "cleanup_posted": [],
+      "note": "36일 연속(11/14~12/19) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl·WebFetch 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
+    }
   }
 ]
