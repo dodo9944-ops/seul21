@@ -4833,5 +4833,64 @@
       "cleanup_posted": [],
       "note": "37일 연속(11/14~12/20) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-21 06:31",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch로 재개발·재건축·정비사업 관련 뉴스를 약 25회 질의로 검색(조합설립인가, 도시정비법 개정, 모아타운/신속통합기획, 재초환 소송·판결, 관리처분·사업시행계획 인가, 시공사 선정·유찰, 공사비 갈등, 이주비·HUG, 용적률·공공기여, 압구정·한남·흑석·성수·잠실·여의도 주요 사업장, 건설사 연간 수주 실적 등). 네트워크 정책상 거의 모든 언론사·정부기관 원문 호스트(m.news.nate.com, biz.sbs.co.kr, etoday.co.kr, cleanup.seoul.go.kr 등)에 WebFetch/curl 직접 접속이 차단되어, WebSearch가 반환한 요약문으로만 기사 존재·날짜·수치를 교차확인했다. 다수 후보(국토부 도시정비법 시행령 입법예고, 목동8단지·미아2구역·상대원2구역 시공사 선정 동향, 재초환 판결 등)는 이미 news1216b~news1220a에 게시됐거나 핵심 사실이 기존 게시물과 중복되어 제외했다. 서울시 제13차 정비사업 통합심의위원회(중화우성타운·상계5구역·답십리 등) 건은 검색 결과 일부가 2025년 12월 보도로 표기되어 있어(연도 불일치 의심) '오늘' 기준일 오독 방지(CLAUDE.md §13) 차원에서 신뢰도 부족으로 제외했다. GS건설 '도시정비 수주 11조원 돌파' 건은 nate.com 집계 기사 제목에서는 '돌파'로 표기됐으나, 추가 검색 결과 다수 매체가 하안주공12단지·독산2구역 수주를 '전망'으로만 보도(누적 8조9572억원 확정, 11조는 두 사업 수주 가정)하고 있어 수치 확정 여부가 불일치해 제외했다.",
+    "candidates_considered": [
+      {
+        "title": "GS건설, 도시정비사업 연간 수주 11조원 돌파(자이, 광명 하안주공12단지·금천구 독산2구역)",
+        "reason_excluded": "nate.com 집계 기사 제목은 '돌파'로 표기했으나 원문 직접 접속 불가. 추가 WebSearch 교차확인 결과 다수 매체가 두 사업 수주를 아직 '전망'(우선협상대상자 지정 단계)으로만 보도하고 있어 확정 여부가 출처 간 불일치 — 확정 수치 게시 기준 미충족으로 제외"
+      },
+      {
+        "title": "서울시 제13차 정비사업 통합심의위원회 조건부 의결(중랑구 중화우성타운 재건축, 노원구 상계5구역 재개발, 동대문구 답십리 자동차부품상가 재개발)",
+        "reason_excluded": "WebSearch 검색 결과 일부 출처가 해당 회의를 2025년 12월 19일 보도로 표기하고 있어 금년(2026년) 제13차 회의와 연도가 혼동될 위험이 있음. CLAUDE.md §13(KST '오늘' 기준일 오독 금지) 원칙에 따라 연도 확정이 안 되는 건은 게시하지 않고 제외"
+      },
+      {
+        "title": "국토교통부 도시정비법 시행령 개정안 입법예고(공원·녹지 기준 완화, 임대주택 공급 확대 등)",
+        "reason_excluded": "핵심 내용이 이미 news1216b·news1217a·news1218a로 게시 완료 — 중복 게시 방지 원칙(6번)에 따라 제외"
+      },
+      {
+        "title": "마천1구역 재개발 시공자 선정 재입찰(현대건설 무응찰 유찰)",
+        "reason_excluded": "핵심 보도 시점이 2026년 11월 19일로 확인돼 '최근 24~48시간' 기준(CLAUDE.md 1번)에 크게 못 미쳐 제외. 신규 재입찰 결과가 나오면 추후 게시 검토"
+      },
+      {
+        "title": "성남 상대원2구역 GS건설·DL이앤씨 시공권 분쟁",
+        "reason_excluded": "2026년 4월 가처분 사건은 기존 case 데이터(판례 카테고리)에 이미 수록. 12월 보도분은 최종 결론 없이 '협의 중단 요구' 단계에 머물러 있어 사실관계 확정 부족으로 제외"
+      }
+    ],
+    "selected_articles": [
+      {
+        "id": "news1221a",
+        "title": "현대건설, 도시정비사업 연간 수주 15조원 돌파…업계 최초, 압구정·목동·여의도·용산 등 12곳 확보",
+        "source": "SBS Biz (교차확인: 아이뉴스24, 코리안센터)",
+        "url": "https://biz.sbs.co.kr/amp/article/20000353703",
+        "date": "2026-12-18"
+      },
+      {
+        "id": "news1221b",
+        "title": "서울시 도계위, 노원 하계한신동성·도봉 쌍문5구역 재건축 정비계획 수정가결…방배 대우효령·종로 숭인동은 보류",
+        "source": "이투데이 (교차확인: 코리안센터)",
+        "url": "https://etoday.co.kr/news/view/2660030",
+        "date": "2026-12-11"
+      }
+    ],
+    "post_success_count": 2,
+    "post_fail_count": 0,
+    "fail_reasons": "없음",
+    "shortfall_reason": "목표 3건 중 2건만 게시. 검색된 나머지 후보들은 (a) 이미 기존 게시물(news1216b~news1220a)과 핵심 사실이 중복되거나, (b) 연도·수치가 출처 간 불일치해 CLAUDE.md §13 'KST 오늘 기준일' 및 중복방지(6번) 원칙상 게시 기준을 충족하지 못했다. CLAUDE.md 지침 2번(품질 낮은 기사로 억지로 채우지 않음) 원칙에 따라 2건만 게시.",
+    "commit_sha": "a09adc7dc",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음). downloads/news_20261221a.html, news_20261221b.html 생성 확인(직전 템플릿 news_20261220a.html 구조 그대로 복사해 제목·본문만 교체). pages/library.html fileMap, index.html newsFileMap에 news1221a·news1221b 등록 확인. mock-data.js?v= 캐시버스터를 로드하는 49개 HTML 전체에서 20261220a→20261221a로 일괄 동기화, 잔존 구버전·무버전 참조 각 0건. 기존 MOCK.library 항목(총 251건)·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(신규 2건 추가만 수행, 251→253건).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 \"https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1\" 결과 agent-proxy가 'CONNECT tunnel failed, response 403'(no rule or network setting allows this host)로 즉시 차단됨. WebFetch도 동일 호스트에서 'ENOTFOUND'로 차단 확인. 38일 연속(11/14~12/21) 동일 호스트(cleanup.seoul.go.kr) 차단 지속.",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "cleanup_posted": [],
+      "note": "38일 연속(11/14~12/21) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl·WebFetch 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
+    }
   }
 ]
