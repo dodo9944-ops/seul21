@@ -4892,5 +4892,68 @@
       "cleanup_posted": [],
       "note": "38일 연속(11/14~12/21) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl·WebFetch 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-22 06:31",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch로 재개발·재건축·정비사업 관련 뉴스를 약 18회 질의로 검색(국토부 도시정비법 시행령 개정, 모아타운/신속통합기획, 재초환 소송·판결, 관리처분·사업시행계획 인가, 시공사 선정·유찰, 공사비 갈등, 이주비·HUG, 압구정·목동·여의도·용산 등 주요 사업장, 서울시 통합심의위원회, 법원 판결 등). 네트워크 정책상 거의 모든 언론사·정부기관 원문 호스트(biz.heraldcorp.com, supple.kr, etoday.co.kr, cleanup.seoul.go.kr 등)에 WebFetch/curl 직접 접속이 차단되어, WebSearch가 반환한 요약문으로만 기사 존재·날짜·수치를 교차확인했다.",
+    "candidates_considered": [
+      {
+        "title": "국토교통부 도시정비법 시행령 개정안 입법예고(공원·녹지 기준 완화, 방재시설 무상양도, 동의철회 통지기한 단축)",
+        "reason_excluded": "핵심 내용이 이미 news1217a·news1218a로 게시 완료 — 중복 게시 방지 원칙(6번)에 따라 제외"
+      },
+      {
+        "title": "서초구 반포현대 재초환 부담금 179억원·12월30일 부과시한 임박, 전재연 삭발 집회",
+        "reason_excluded": "핵심 사실이 news0922c·news1116b·news1123a·news1213a·news1219a 등에 이미 상세 게시됨. 이번 검색에서 부과처분 확정·행정소송 제기 등 새로운 사실관계 확인이 안 되어 중복 게시 방지 원칙(6번)에 따라 제외"
+      },
+      {
+        "title": "GS건설, 광명 하안주공12단지·금천 독산2구역 우선협상대상자 선정(공사비 약 1조3781억원)",
+        "reason_excluded": "보도 시점·총회 결과 확정 여부가 출처 간 불일치하고 최근 24~48시간 기준에 맞는 후속 보도를 확인하지 못해 게시 기준 미충족으로 제외"
+      },
+      {
+        "title": "서울시 제13차 정비사업 통합심의위원회(중랑구 중화우성타운·노원구 상계5구역·동대문구 답십리)",
+        "reason_excluded": "검색 결과 해당 회의가 2025년 12월 18일 개최로 확인돼(연도 상이) KST 오늘 기준일 오독 방지 원칙(CLAUDE.md §13)에 따라 제외. 전날 로그에서도 동일 사유로 제외된 바 있음"
+      },
+      {
+        "title": "신림4구역 재개발(신속통합기획 확정, 숲세권 992세대)",
+        "reason_excluded": "매체별 세대수·층수 수치가 상이(32층 992세대 vs 33층 998세대)하고 확정 시점이 2026년 4월로 최근 24~48시간 기준에 크게 못 미쳐 제외"
+      },
+      {
+        "title": "목동8단지 대우건설 시공사 선정(총공사비 1조1100억원)",
+        "reason_excluded": "이미 news1214a로 게시 완료 — 중복 게시 방지 원칙(6번)에 따라 제외"
+      }
+    ],
+    "selected_articles": [
+      {
+        "id": "news1222a",
+        "title": "LH, 광진구 중곡아파트 공공재건축 사업시행계획인가 확보…348세대, 2028년 착공 목표",
+        "source": "뉴스투데이(news2day)",
+        "url": "https://www.news2day.co.kr/article/20261217500269",
+        "date": "2026-12-17"
+      },
+      {
+        "id": "news1222b",
+        "title": "서울시 제25차 통합심의위, 압구정3구역 5229가구·목동10단지 4248가구 등 6건 조건부 의결",
+        "source": "뉴데일리 (교차확인: 코리안센터)",
+        "url": "https://newdaily.co.kr/site/data/html/2026/12/18/2026121850077.html",
+        "date": "2026-12-18"
+      }
+    ],
+    "post_success_count": 2,
+    "post_fail_count": 0,
+    "fail_reasons": "없음",
+    "shortfall_reason": "목표 3건 중 2건만 게시. 검색된 나머지 후보들은 (a) 이미 기존 게시물(news1217a~news1219a 등)과 핵심 사실이 중복되거나, (b) 수치·연도가 출처 간 불일치해 CLAUDE.md §13 'KST 오늘 기준일' 오독 방지 및 중복방지(6번) 원칙상 게시 기준을 충족하지 못했다. CLAUDE.md 지침 2번(품질 낮은 기사로 억지로 채우지 않음) 원칙에 따라 2건만 게시.",
+    "commit_sha": "24f6901d0",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음). downloads/news_20261222a.html, news_20261222b.html 생성 확인(직전 템플릿 news_20261221b.html 구조 그대로 복사해 제목·본문만 교체). pages/library.html fileMap, index.html newsFileMap에 news1222a·news1222b 등록 확인. mock-data.js?v= 캐시버스터를 로드하는 49개 HTML 전체에서 20261221a→20261222a로 일괄 동기화, 잔존 구버전·무버전 참조 각 0건. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(신규 2건 추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 'https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1' 결과 agent-proxy가 'CONNECT tunnel failed, response 403'(no rule or network setting allows this host)로 즉시 차단됨. 39일 연속(11/14~12/22) 동일 호스트(cleanup.seoul.go.kr) 차단 지속.",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "cleanup_posted": [],
+      "note": "39일 연속(11/14~12/22) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
+    }
   }
 ]
