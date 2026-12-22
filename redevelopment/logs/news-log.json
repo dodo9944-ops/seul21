@@ -5002,7 +5002,7 @@
     "post_fail_count": 0,
     "fail_reasons": "없음",
     "shortfall_reason": "목표 3건 중 2건만 게시. 추가 검색 후보들은 (a) 이미 기존 게시물(news1216b·news1217a·news1218a 등)과 핵심 사실이 중복되거나, (b) 보도 시점·수치가 출처 간 불일치하거나, (c) 리모델링 등 핵심 검색 대상(재건축·재개발·도시정비사업)과 범주가 달라 CLAUDE.md 지침 2번(품질 낮은 기사로 억지로 채우지 않음) 원칙에 따라 2건만 게시.",
-    "commit_sha": "PENDING",
+    "commit_sha": "969295c22",
     "pushed_branch": "backup-bitseum-rebrand-20260824",
     "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
     "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음). downloads/news_20261223a.html, news_20261223b.html 생성 확인(직전 템플릿 news_20261222b.html 구조 그대로 복사해 제목·본문만 교체). pages/library.html fileMap, index.html newsFileMap에 news1223a·news1223b 등록 확인. mock-data.js?v= 캐시버스터를 로드하는 49개 HTML 전체에서 20261222b→20261223a로 일괄 동기화, 잔존 구버전·무버전 참조 각 0건. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(신규 2건 추가만 수행).",
