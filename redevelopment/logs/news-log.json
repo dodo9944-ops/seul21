@@ -4955,5 +4955,64 @@
       "cleanup_posted": [],
       "note": "39일 연속(11/14~12/22) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
     }
+  },
+  {
+    "run_at_kst": "2026-12-23 06:31",
+    "branch": "backup-bitseum-rebrand-20260824",
+    "search_summary": "WebSearch로 재개발·재건축·정비사업 관련 뉴스를 약 20회 질의로 검색(서울시 통합심의위원회, 도시정비법 시행령 개정, 모아통합기획, 재초환 소송·판결, 시공자 선정·유찰·수의계약, 공사비 갈등, 법원 판결, 조합설립, HUG 이주비 등). 네트워크 정책상 거의 모든 언론사·정부기관 원문 호스트(etoday.co.kr, khan.co.kr, jkn.co.kr, mtn.co.kr, cleanup.seoul.go.kr 등)에 WebFetch/curl 직접 접속이 차단되어, WebSearch가 반환한 요약문으로만 기사 존재·날짜·수치를 교차확인했다. 경향신문 12/21자 기사는 WebSearch로 발행연도가 2025년임을 확인해 KST 오늘 기준일 오독 방지 원칙(CLAUDE.md §13)에 따라 제외했다.",
+    "candidates_considered": [
+      {
+        "title": "GS건설, 광명 하안주공12단지·금천 독산2구역 우선협상대상자 선정(공사비 약 2.2조원 추가)",
+        "reason_excluded": "보도 시점·총회 결과 확정 여부가 출처 간 불일치(연도 특정 불가)하여 전날 로그와 동일 사유로 제외"
+      },
+      {
+        "title": "서울시, 정비사업 공정 단축 우수 자치구 5곳·모범조합 10곳 선정(12월 3일 발표, 12월 24일 표창)",
+        "reason_excluded": "보도 시점이 12월 3일로 최근 24~48시간 기준에 크게 못 미치고, 단순 포상 발표로 실무 영향도가 상대적으로 낮아 제외"
+      },
+      {
+        "title": "신답극동 리모델링, 상가 갈등 봉합…공사 정상화 수순 (MTN 12월16일 단독)",
+        "reason_excluded": "도시정비법상 '재건축·재개발' 정비사업이 아닌 주택법상 리모델링 사업이라 작업 지시의 핵심 검색 대상(정비사업)과 결이 달라 제외. 보도 시점도 6일 경과"
+      },
+      {
+        "title": "두산건설 천호8구역 재개발 시공사 선정(올해 수주 6조원 돌파)",
+        "reason_excluded": "이미 news1216b로 게시 완료 — 중복 게시 방지 원칙(6번)에 따라 제외"
+      },
+      {
+        "title": "국토교통부 도시정비법 시행령 개정안 입법예고(공원녹지 완화 등)",
+        "reason_excluded": "이미 news1217a·news1218a로 게시 완료 — 중복 게시 방지 원칙(6번)에 따라 제외"
+      }
+    ],
+    "selected_articles": [
+      {
+        "id": "news1223a",
+        "title": "서울시 제26차 통합심의위, 송파미성아파트 768세대·안암1구역 430세대 등 조건부 의결",
+        "source": "이투데이 (교차확인: 아시아경제·서플·대한전문건설신문)",
+        "url": "https://www.etoday.co.kr/news/view/2663635",
+        "date": "2026-12-22"
+      },
+      {
+        "id": "news1223b",
+        "title": "반포미도1차 재건축 시공사 선정, 2차 현장설명회도 삼성물산 단독 참석…수의계약 절차 돌입",
+        "source": "머니투데이방송(MTN)",
+        "url": "https://news.mtn.co.kr/article/2026120910335794525",
+        "date": "2026-12-09"
+      }
+    ],
+    "post_success_count": 2,
+    "post_fail_count": 0,
+    "fail_reasons": "없음",
+    "shortfall_reason": "목표 3건 중 2건만 게시. 추가 검색 후보들은 (a) 이미 기존 게시물(news1216b·news1217a·news1218a 등)과 핵심 사실이 중복되거나, (b) 보도 시점·수치가 출처 간 불일치하거나, (c) 리모델링 등 핵심 검색 대상(재건축·재개발·도시정비사업)과 범주가 달라 CLAUDE.md 지침 2번(품질 낮은 기사로 억지로 채우지 않음) 원칙에 따라 2건만 게시.",
+    "commit_sha": "PENDING",
+    "pushed_branch": "backup-bitseum-rebrand-20260824",
+    "deploy_status": "해당 없음 — 대장 지시(2026-09-28)에 따라 Vercel 배포는 본 작업에서 시도하지 않음(07:30 일괄배포 대기)",
+    "pre_deploy_verification": "node --check redevelopment/assets/data/mock-data.js 통과(구문오류 없음). downloads/news_20261223a.html, news_20261223b.html 생성 확인(직전 템플릿 news_20261222b.html 구조 그대로 복사해 제목·본문만 교체). pages/library.html fileMap, index.html newsFileMap에 news1223a·news1223b 등록 확인. mock-data.js?v= 캐시버스터를 로드하는 49개 HTML 전체에서 20261222b→20261223a로 일괄 동기화, 잔존 구버전·무버전 참조 각 0건. 기존 MOCK.library 항목·downloads/*.html·fileMap/newsFileMap 기존 등록은 삭제·수정하지 않음(신규 2건 추가만 수행).",
+    "cleanup_mongttang": {
+      "list_access_result": "curl -sS -A Mozilla/5.0 'https://cleanup.seoul.go.kr/cleanup/bbs/lscr.do?bbsClCode=100&ctgryClCode=100&searchCode=&searchValue=&cpage=1' 결과 agent-proxy가 'CONNECT tunnel failed, response 403'(no rule or network setting allows this host)로 즉시 차단됨. 40일 연속(11/14~12/23) 동일 호스트(cleanup.seoul.go.kr) 차단 지속.",
+      "checked_announcements_count": 0,
+      "new_announcements_count": 0,
+      "posted_announcement_ids": [],
+      "cleanup_posted": [],
+      "note": "40일 연속(11/14~12/23) 동일 호스트(cleanup.seoul.go.kr) 차단 지속. 이 실행은 사람이 지켜보지 않는 예약 작업(scheduled task)으로 진행되어 네트워크 허용 목록 확장을 요청할 승인자가 없으므로, update_environment/create_environment 등 승인이 필요한 요청은 시도하지 않고 curl 접속 실패만 기록함. 해제를 위해서는 대장이 직접 세션에서 호스트 허용 승인 프롬프트에 응답하거나, Settings에서 환경의 allowed_hosts에 cleanup.seoul.go.kr을 직접 등록해야 함."
+    }
   }
 ]
